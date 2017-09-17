@@ -8,6 +8,8 @@ This projects does the following-
 3) A rest application with embedded H2 database , need to starts multiple instances , first it will register itself with eureka, then will be available through Zuul.
 
 # Zuul routes-
-### localhost:9000/routes    ----- shows all the available routes
+### localhost:9000/routes    
+        shows all the available routes
 
-### localhost:9000/library/books  ---------shows the contents from on of the rest app. here 'library' is the registered service name with eureka.
+### localhost:9000/library/books  
+        shows the contents from on of the rest app. here 'library' is the registered service name with eureka.
